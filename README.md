@@ -1,43 +1,40 @@
 # 👋 Olá, eu sou o João Henrique
 
-💻 Desenvolvedor em formação com foco em aplicações web, mobile e APIs REST  
-🚀 Experiência com Java, Spring Boot, Kotlin, Jetpack Compose, React, Node.js e bancos de dados  
-🏗️ Interesse em arquitetura de software, integração entre sistemas, segurança e boas práticas  
-📚 Sempre evoluindo por meio de projetos acadêmicos e aplicações completas
+Desenvolvedor júnior formado em **Análise e Desenvolvimento de Sistemas (FIAP)**, com foco em **back-end Java/Spring Boot** e **dados em Python**.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## 📌 Projetos
 
-- **Mobile:** Kotlin, Jetpack Compose, Android Studio
-- **Back-end:** Java, Spring Boot, Spring Security, JWT, Node.js, NestJS
-- **Front-end:** React, Next.js, JavaScript, TypeScript, HTML, CSS
-- **Banco de Dados:** MongoDB, MySQL, Oracle Database, PostgreSQL
-- **Ferramentas:** Git, GitHub, Swagger, Insomnia, IntelliJ IDEA
-- **Boas práticas:** APIs REST, arquitetura em camadas, Clean Code, integração com IA
+### 💡 [InovaGAB](https://github.com/joaohenrique12-web/InovaGAB_Android) · App Android + API REST
+Plataforma de gestão de inovação corporativa para o Grupo Águia Branca: login por perfil (operador, gestor e liderança), cadastro e análise de ideias, ranking, projetos e dashboards.
 
----
+**O que eu fiz:** desenvolvi o app em Kotlin com Jetpack Compose e a [API em Spring Boot](https://github.com/joaohenrique12-web/Backend_Public_InovaGAB), com autenticação JWT, controle de acesso por perfil, MongoDB, documentação no Swagger, Docker e integração com IA (Gemini) para pontuar ideias.
 
-## 📌 Projetos em Destaque
+`Kotlin` `Jetpack Compose` `Java` `Spring Boot` `JWT` `MongoDB` `Docker`
 
-### 🔹 InovaGAB Android
-Aplicativo Android para gestão de inovação corporativa, com login por perfil, cadastro e análise de ideias, ranking, projetos, dashboards, orientações estratégicas e integração com backend real.
+### 🫀 [CardioRadar](https://github.com/joaohenrique12-web/saude-cardiovascular-brasil) · Análise de dados em saúde
+Estudo com dados reais do SUS sobre o acompanhamento de pacientes com insuficiência cardíaca após a alta: quantos têm consulta especializada em até 3 meses e se isso se associa a menos reinternação.
 
-### 🔹 Backend Public InovaGAB
-API REST em Spring Boot para o InovaGAB, com autenticação JWT, controle de acesso por perfis, MongoDB, CRUD de ideias, projetos e orientações estratégicas, dashboard executivo e integração com IA Gemini.
+**O que eu fiz:** a parte de dados e tecnologia do time: scripts em Python para montar a coorte e rodar as análises, e o painel interativo em Streamlit ([cardioradar.streamlit.app](https://cardioradar.streamlit.app)).
 
-### 🔹 Gestão Energética
-Projeto em Java com Spring Boot para cadastro e monitoramento de equipamentos, com lógica de alerta para picos de consumo de energia.
+`Python` `Pandas` `DuckDB` `Streamlit`
 
----
+### ⚡ [Gestão Energética](https://github.com/joaohenrique12-web/gestao-energetica)
+API para cadastro e monitoramento de equipamentos, com alerta automático em picos de consumo de energia.
 
-## 📈 Objetivo
-
-Atuar como desenvolvedor em projetos que gerem impacto real, evoluindo em arquitetura de software, APIs escaláveis, integração entre sistemas e desenvolvimento de aplicações completas.
+`Java` `Spring Boot`
 
 ---
+
+## 🛠️ Tecnologias
+
+- **Back-end:** Java, Spring Boot, Spring Security, JWT, APIs REST
+- **Dados:** Python, Pandas, DuckDB, SQL, Streamlit
+- **Mobile:** Kotlin, Jetpack Compose
+- **Bancos de dados:** MySQL, PostgreSQL, Oracle, MongoDB
+- **Ferramentas:** Git, GitHub, Docker, Swagger, Insomnia, IntelliJ IDEA, Figma
 
 ## 📫 Contato
 
-- **LinkedIn:** www.linkedin.com/in/joão-henriqueam
-- **Email:** joaohenrique.aragao.16@gmail.com
+[LinkedIn](https://www.linkedin.com/in/joao-henriqueam) · joaohenrique.aragao.16@gmail.com
